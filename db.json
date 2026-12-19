@@ -1,0 +1,85 @@
+{
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Maya Chen",
+      "specialty": "Cardiology",
+      "city": "New York",
+      "rating": 4.9,
+      "experience": 12,
+      "photo": "https://randomuser.me/api/portraits/women/44.jpg",
+      "bio": "Patient-focused cardiology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 2,
+      "name": "Dr. Daniel Brooks",
+      "specialty": "Neurology",
+      "city": "Boston",
+      "rating": 4.8,
+      "experience": 9,
+      "photo": "https://randomuser.me/api/portraits/men/32.jpg",
+      "bio": "Patient-focused neurology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 3,
+      "name": "Dr. Amelia Wilson",
+      "specialty": "Dermatology",
+      "city": "Chicago",
+      "rating": 4.9,
+      "experience": 11,
+      "photo": "https://randomuser.me/api/portraits/women/68.jpg",
+      "bio": "Patient-focused dermatology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 4,
+      "name": "Dr. Noah Patel",
+      "specialty": "Pediatrics",
+      "city": "New York",
+      "rating": 4.7,
+      "experience": 8,
+      "photo": "https://randomuser.me/api/portraits/men/52.jpg",
+      "bio": "Patient-focused pediatrics specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 5,
+      "name": "Dr. Sophia Reed",
+      "specialty": "Cardiology",
+      "city": "Boston",
+      "rating": 4.8,
+      "experience": 14,
+      "photo": "https://randomuser.me/api/portraits/women/65.jpg",
+      "bio": "Patient-focused cardiology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 6,
+      "name": "Dr. Ethan Morgan",
+      "specialty": "Orthopedics",
+      "city": "Chicago",
+      "rating": 4.6,
+      "experience": 10,
+      "photo": "https://randomuser.me/api/portraits/men/75.jpg",
+      "bio": "Patient-focused orthopedics specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 7,
+      "name": "Dr. Olivia Bennett",
+      "specialty": "Neurology",
+      "city": "New York",
+      "rating": 4.9,
+      "experience": 13,
+      "photo": "https://randomuser.me/api/portraits/women/49.jpg",
+      "bio": "Patient-focused neurology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 8,
+      "name": "Dr. Lucas Hayes",
+      "specialty": "Dermatology",
+      "city": "Boston",
+      "rating": 4.7,
+      "experience": 7,
+      "photo": "https://randomuser.me/api/portraits/men/46.jpg",
+      "bio": "Patient-focused dermatology specialist with experience in consultations, diagnosis and ongoing care."
+    }
+  ],
+  "appointments": []
+}
