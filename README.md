@@ -18,7 +18,9 @@ Copy `.env.example` to `.env` to override `VITE_API_URL` if needed. Never place 
 
 ## Structure
 
-- `src/App.jsx` contains routes, directory, profile and appointment forms.
+- `src/App.jsx` contains the directory, pagination and routes.
+- `src/ClinicPages.jsx` contains lazily loaded profiles and appointment pages.
+- `src/shared.jsx` contains shared display components.
 - `src/store.js` manages API state and appointment operations with Zustand.
 - `src/api.js` configures the Axios client.
 - `src/styles.css` contains responsive styles.
@@ -29,6 +31,10 @@ Copy `.env.example` to `.env` to override `VITE_API_URL` if needed. Never place 
 - Favorites: save doctors using the heart button and browse them from Favorites.
 - Light and dark themes: use the theme button in the navigation bar.
 - Debounced search: results update 300 ms after typing stops.
+- Pagination: six doctors per page, with filter resets.
+- Skeleton loading: placeholder cards appear while doctors load.
+- Animations: subtle card transitions and loading shimmer respect reduced-motion preferences.
+- Lazy loading: appointment and profile pages load on demand, and doctor images use native lazy loading.
 - Favorites and theme preferences persist in browser local storage through Zustand.
 
 ## Checks

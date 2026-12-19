@@ -10,3 +10,19 @@
 :root[data-theme="dark"] .special{background:#244b45;color:#9ae7d2}
 :root[data-theme="dark"] .cardlink,:root[data-theme="dark"] footer{border-color:#345054}
 @media(max-width:580px){.nav nav{gap:8px;font-size:12px}.brand{font-size:17px;gap:5px}.brand .dot{margin-left:-5px}.brandmark{width:27px;height:27px}.iconbutton{width:30px;height:30px}}
+
+.pagination{display:flex;align-items:center;justify-content:center;gap:16px;margin:26px 0;color:inherit}
+.pagination button{border:1px solid #c9ded7;border-radius:9px;background:#fff;color:#087567;padding:8px 14px;font-weight:700}
+.pagination button:disabled{opacity:.45;cursor:default}
+:root[data-theme="dark"] .pagination button{background:#203a3d;color:#9ae7d2;border-color:#345054}
+.skeleton{overflow:hidden;min-height:230px}
+.sk-avatar,.sk-line{background:linear-gradient(100deg,#e3ece8 20%,#f5f9f7 45%,#e3ece8 70%);background-size:220% 100%;animation:shimmer 1.4s linear infinite}
+.sk-avatar{width:72px;height:72px;border-radius:20px;margin-bottom:22px}
+.sk-line{height:14px;border-radius:8px;margin:12px 0;width:90%}.sk-line.short{width:42%}.sk-line.medium{width:68%}
+:root[data-theme="dark"] .sk-avatar,:root[data-theme="dark"] .sk-line{background-image:linear-gradient(100deg,#294346 20%,#385356 45%,#294346 70%)}
+@keyframes shimmer{to{background-position:-220% 0}}
+.card{transition:transform .18s ease,box-shadow .18s ease}
+.card:not(.skeleton):hover{transform:translateY(-3px);box-shadow:0 10px 25px #173b301c}
+.cardlink,.primary,.iconbutton{transition:background-color .16s ease,color .16s ease}
+.primary:hover{background:#096b60}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
