@@ -33,7 +33,8 @@ Copy `.env.example` to `.env` to override `VITE_API_URL` if needed. Never place 
 - Debounced search: results update 300 ms after typing stops.
 - Pagination: six doctors per page, with filter resets.
 - Skeleton loading: placeholder cards appear while doctors load.
-- Animations: subtle card transitions and loading shimmer respect reduced-motion preferences.
+- Animations: navigation transitions, animated menu opening, card hover effects and loading shimmer respect reduced-motion preferences.
+- Filter menus support keyboard navigation, selection and Escape.
 - Lazy loading: appointment and profile pages load on demand, and doctor images use native lazy loading.
 - Favorites and theme preferences persist in browser local storage through Zustand.
 

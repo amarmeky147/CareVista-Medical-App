@@ -26,3 +26,34 @@
 .cardlink,.primary,.iconbutton{transition:background-color .16s ease,color .16s ease}
 .primary:hover{background:#096b60}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Filter menus */
+.filters{position:relative;z-index:2;align-items:stretch}
+.filterselect{position:relative;min-width:170px}
+.selecttrigger{height:100%;min-height:46px;display:flex;align-items:center;gap:10px;width:100%;padding:0 13px;border:1px solid #d3e4dd;border-radius:11px;background:#f3f8f6;color:#244940;font-weight:600;transition:background .18s,border-color .18s,box-shadow .18s}
+.selecttrigger span{flex:1;text-align:left;white-space:nowrap}
+.selecttrigger:hover,.is-open .selecttrigger{background:#e7f4ee;border-color:#76b5a4;box-shadow:0 0 0 3px #087e7012}
+.selecttrigger .chevron{transition:transform .2s ease}
+.is-open .chevron{transform:rotate(180deg)}
+.selectmenu{position:absolute;top:calc(100% + 8px);left:0;min-width:100%;width:max-content;max-width:min(280px,80vw);max-height:260px;overflow:auto;padding:6px;background:#fff;border:1px solid #d4e4de;border-radius:14px;box-shadow:0 14px 35px #153d3429;transform-origin:top;animation:menu-in .17s ease-out;z-index:5}
+.menuheading{padding:6px 10px;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#628078}
+.selectoption{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:9px 11px;border-radius:8px;cursor:pointer;color:#25443c}
+.selectoption.is-active{background:#e6f3ed}
+.selectoption[aria-selected=true]{color:#087567;font-weight:700}
+@keyframes menu-in{from{opacity:0;transform:translateY(-5px) scale(.98)}to{opacity:1;transform:none}}
+:root[data-theme="dark"] .selecttrigger,:root[data-theme="dark"] .selectmenu{background:#203a3d;color:#d4e9e3;border-color:#345054}
+:root[data-theme="dark"] .selectoption{color:#d4e9e3}
+:root[data-theme="dark"] .selectoption.is-active{background:#31534d}
+:root[data-theme="dark"] .selectoption[aria-selected=true]{color:#9ae7d2}
+@media(max-width:700px){.filterselect{flex:1;min-width:140px}.selectmenu{width:100%}}
+/* Page and navigation motion */
+.routeenter{animation:route-in .28s cubic-bezier(.2,.7,.2,1)}
+@keyframes route-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+nav a{position:relative;border-bottom:0}
+nav a::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;border-radius:3px 3px 0 0;background:#087e70;transform:scaleX(0);transition:transform .22s ease}
+nav a.active::after,nav a:hover::after{transform:scaleX(1)}
+.sk-top{display:flex;justify-content:space-between;align-items:flex-start}
+.sk-pill{height:23px;width:48px;border-radius:20px;background:linear-gradient(100deg,#e3ece8 20%,#f5f9f7 45%,#e3ece8 70%);background-size:220% 100%;animation:shimmer 1.4s linear infinite}
+.sk-divider{height:1px;background:#dce8e4;margin:16px 0}
+.skeleton{min-height:270px}
+@media(prefers-reduced-motion:reduce){.routeenter,.selectmenu,.sk-pill{animation:none!important}nav a::after,.selecttrigger,.chevron{transition:none!important}}
