@@ -31,7 +31,7 @@ Copy `.env.example` to `.env` to override `VITE_API_URL` if needed. Never place 
 - Favorites: save doctors using the heart button and browse them from Favorites.
 - Light and dark themes: use the theme button in the navigation bar.
 - Debounced search: results update 300 ms after typing stops.
-- Pagination: 24 sample doctors, six per page, with filter resets.
+- Pagination: 24 sample doctors, eight per page, with filter resets.
 - Skeleton loading: placeholder cards appear while doctors load.
 - Animations: animated page exit and entry transitions, animated menu opening, card hover effects and loading shimmer respect reduced-motion preferences.
 - Filter menus support keyboard navigation, selection and Escape.
