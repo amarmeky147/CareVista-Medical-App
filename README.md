@@ -2,15 +2,38 @@
 
 A responsive medical appointment directory built with React and Vite. Browse specialists, search and filter by city or specialty, view profiles, book visits, reschedule and cancel appointments.
 
-## Run locally
+## Download and run locally
 
-Requirements: Node.js 20.19+ or 22.12+ and npm.
+### Requirements
 
-1. Run `npm install`.
-2. Run `npm start` to start Vite and the local JSON Server together.
-3. Open the URL printed by Vite (usually http://localhost:5173).
+- Node.js 20.19+ or 22.12+ and npm
+- Git if you prefer cloning
 
-The API runs at http://localhost:3001 and watches db.json for changes. Appointments are saved in `db.json`. Use fictional patient details for demonstrations. To run services separately, use `npm run api` and `npm run dev` in two terminals.
+### Download
+
+On the [GitHub repository](https://github.com/amarmeky147/CareVista-Medical-App), select **Code → Download ZIP**, then extract the archive. Open a terminal in the extracted project folder containing `package.json`.
+
+Alternatively, clone the repository:
+
+```bash
+git clone https://github.com/amarmeky147/CareVista-Medical-App.git
+cd CareVista-Medical-App
+```
+
+### Start the app
+
+From the project folder, run:
+
+```bash
+npm install
+npm start
+```
+
+Open the Local URL printed by Vite, usually http://localhost:5173. The start command launches both Vite and JSON Server. The API is available at http://localhost:3001. No environment file is required for local use.
+
+Keep the terminal running while using the app. Press Ctrl+C to stop both services. If ports 5173 or 3001 are already in use, stop the other local instance first.
+
+Appointments are saved in `db.json`. Use fictional patient details for demonstrations. To run services separately, use `npm run api` and `npm run dev` in two terminals.
 
 ## Configuration
 
