@@ -79,6 +79,166 @@
       "experience": 7,
       "photo": "https://randomuser.me/api/portraits/men/46.jpg",
       "bio": "Patient-focused dermatology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 9,
+      "name": "Dr. Aisha Hassan",
+      "specialty": "Endocrinology",
+      "city": "Cairo",
+      "rating": 4.9,
+      "experience": 12,
+      "photo": "https://randomuser.me/api/portraits/women/47.jpg",
+      "bio": "Patient-focused endocrinology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 10,
+      "name": "Dr. Omar Farouk",
+      "specialty": "Cardiology",
+      "city": "Giza",
+      "rating": 4.8,
+      "experience": 15,
+      "photo": "https://randomuser.me/api/portraits/men/60.jpg",
+      "bio": "Patient-focused cardiology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 11,
+      "name": "Dr. Leila Nasser",
+      "specialty": "Pediatrics",
+      "city": "Alexandria",
+      "rating": 4.9,
+      "experience": 10,
+      "photo": "https://randomuser.me/api/portraits/women/45.jpg",
+      "bio": "Patient-focused pediatrics specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 12,
+      "name": "Dr. Karim Adel",
+      "specialty": "Orthopedics",
+      "city": "Cairo",
+      "rating": 4.7,
+      "experience": 9,
+      "photo": "https://randomuser.me/api/portraits/men/41.jpg",
+      "bio": "Patient-focused orthopedics specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 13,
+      "name": "Dr. Nora Ibrahim",
+      "specialty": "Dermatology",
+      "city": "Giza",
+      "rating": 4.8,
+      "experience": 11,
+      "photo": "https://randomuser.me/api/portraits/women/50.jpg",
+      "bio": "Patient-focused dermatology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 14,
+      "name": "Dr. Youssef Kamal",
+      "specialty": "Neurology",
+      "city": "Alexandria",
+      "rating": 4.9,
+      "experience": 14,
+      "photo": "https://randomuser.me/api/portraits/men/33.jpg",
+      "bio": "Patient-focused neurology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 15,
+      "name": "Dr. Sara Mahmoud",
+      "specialty": "Ophthalmology",
+      "city": "Cairo",
+      "rating": 4.7,
+      "experience": 8,
+      "photo": "https://randomuser.me/api/portraits/women/55.jpg",
+      "bio": "Patient-focused ophthalmology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 16,
+      "name": "Dr. Adam Mostafa",
+      "specialty": "Dentistry",
+      "city": "Giza",
+      "rating": 4.8,
+      "experience": 7,
+      "photo": "https://randomuser.me/api/portraits/men/22.jpg",
+      "bio": "Patient-focused dentistry specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 17,
+      "name": "Dr. Mariam Samir",
+      "specialty": "Cardiology",
+      "city": "Alexandria",
+      "rating": 4.9,
+      "experience": 16,
+      "photo": "https://randomuser.me/api/portraits/women/63.jpg",
+      "bio": "Patient-focused cardiology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 18,
+      "name": "Dr. Hassan Ali",
+      "specialty": "Gastroenterology",
+      "city": "Cairo",
+      "rating": 4.8,
+      "experience": 13,
+      "photo": "https://randomuser.me/api/portraits/men/50.jpg",
+      "bio": "Patient-focused gastroenterology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 19,
+      "name": "Dr. Dina Raouf",
+      "specialty": "Endocrinology",
+      "city": "Giza",
+      "rating": 4.7,
+      "experience": 10,
+      "photo": "https://randomuser.me/api/portraits/women/26.jpg",
+      "bio": "Patient-focused endocrinology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 20,
+      "name": "Dr. Tarek Fawzi",
+      "specialty": "Orthopedics",
+      "city": "Alexandria",
+      "rating": 4.8,
+      "experience": 12,
+      "photo": "https://randomuser.me/api/portraits/men/71.jpg",
+      "bio": "Patient-focused orthopedics specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 21,
+      "name": "Dr. Salma Nabil",
+      "specialty": "Pediatrics",
+      "city": "Cairo",
+      "rating": 4.9,
+      "experience": 9,
+      "photo": "https://randomuser.me/api/portraits/women/35.jpg",
+      "bio": "Patient-focused pediatrics specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 22,
+      "name": "Dr. Hana Yasser",
+      "specialty": "Neurology",
+      "city": "Giza",
+      "rating": 4.8,
+      "experience": 11,
+      "photo": "https://randomuser.me/api/portraits/women/29.jpg",
+      "bio": "Patient-focused neurology specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 23,
+      "name": "Dr. Ahmed Reda",
+      "specialty": "Dentistry",
+      "city": "Alexandria",
+      "rating": 4.7,
+      "experience": 8,
+      "photo": "https://randomuser.me/api/portraits/men/18.jpg",
+      "bio": "Patient-focused dentistry specialist with experience in consultations, diagnosis and ongoing care."
+    },
+    {
+      "id": 24,
+      "name": "Dr. Reem Ashraf",
+      "specialty": "Ophthalmology",
+      "city": "Giza",
+      "rating": 4.9,
+      "experience": 10,
+      "photo": "https://randomuser.me/api/portraits/women/71.jpg",
+      "bio": "Patient-focused ophthalmology specialist with experience in consultations, diagnosis and ongoing care."
     }
   ],
   "appointments": []

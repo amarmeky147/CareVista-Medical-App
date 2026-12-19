@@ -10,7 +10,7 @@ Requirements: Node.js 20.19+ or 22.12+ and npm.
 2. Run `npm start` to start Vite and the local JSON Server together.
 3. Open the URL printed by Vite (usually http://localhost:5173).
 
-The API runs at http://localhost:3001. Appointments are saved in `db.json`. Use fictional patient details for demonstrations. To run services separately, use `npm run api` and `npm run dev` in two terminals.
+The API runs at http://localhost:3001 and watches db.json for changes. Appointments are saved in `db.json`. Use fictional patient details for demonstrations. To run services separately, use `npm run api` and `npm run dev` in two terminals.
 
 ## Configuration
 
@@ -31,9 +31,9 @@ Copy `.env.example` to `.env` to override `VITE_API_URL` if needed. Never place 
 - Favorites: save doctors using the heart button and browse them from Favorites.
 - Light and dark themes: use the theme button in the navigation bar.
 - Debounced search: results update 300 ms after typing stops.
-- Pagination: six doctors per page, with filter resets.
+- Pagination: 24 sample doctors, six per page, with filter resets.
 - Skeleton loading: placeholder cards appear while doctors load.
-- Animations: navigation transitions, animated menu opening, card hover effects and loading shimmer respect reduced-motion preferences.
+- Animations: animated page exit and entry transitions, animated menu opening, card hover effects and loading shimmer respect reduced-motion preferences.
 - Filter menus support keyboard navigation, selection and Escape.
 - Lazy loading: appointment and profile pages load on demand, and doctor images use native lazy loading.
 - Favorites and theme preferences persist in browser local storage through Zustand.

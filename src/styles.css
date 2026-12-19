@@ -57,3 +57,10 @@ nav a.active::after,nav a:hover::after{transform:scaleX(1)}
 .sk-divider{height:1px;background:#dce8e4;margin:16px 0}
 .skeleton{min-height:270px}
 @media(prefers-reduced-motion:reduce){.routeenter,.selectmenu,.sk-pill{animation:none!important}nav a::after,.selecttrigger,.chevron{transition:none!important}}
+
+/* Route exit and entry */
+.routeenter{animation:route-in .32s cubic-bezier(.2,.7,.2,1) both}
+.routeenter.routeleave{animation:route-out .17s ease-in both;pointer-events:none}
+@keyframes route-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes route-out{from{opacity:1;transform:none}to{opacity:0;transform:translateY(-7px)}}
+@media(prefers-reduced-motion:reduce){.routeenter,.routeenter.routeleave{animation:none!important}}
