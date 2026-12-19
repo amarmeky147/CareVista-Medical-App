@@ -1,0 +1,37 @@
+# CareVista
+
+A responsive medical appointment directory built with React and Vite. Browse specialists, search and filter by city or specialty, view profiles, book visits, reschedule and cancel appointments.
+
+## Run locally
+
+Requirements: Node.js 20.19+ or 22.12+ and npm.
+
+1. Run `npm install`.
+2. Run `npm start` to start Vite and the local JSON Server together.
+3. Open the URL printed by Vite (usually http://localhost:5173).
+
+The API runs at http://localhost:3001. Appointments are saved in `db.json`. Use fictional patient details for demonstrations. To run services separately, use `npm run api` and `npm run dev` in two terminals.
+
+## Configuration
+
+Copy `.env.example` to `.env` to override `VITE_API_URL` if needed. Never place secrets in Vite environment variables.
+
+## Structure
+
+- `src/App.jsx` contains routes, directory, profile and appointment forms.
+- `src/store.js` manages API state and appointment operations with Zustand.
+- `src/api.js` configures the Axios client.
+- `src/styles.css` contains responsive styles.
+- `db.json` provides sample doctors and appointment storage.
+
+## Checks
+
+Run `npm run build` to create the production bundle. For local preview, run `npm run preview` alongside `npm run api`. The app uses browser history routes. A deployment must serve the app entry point for unknown paths and provide a reachable API. GitHub Pages alone cannot run JSON Server.
+
+## Demo guide
+
+Open Doctors, search and filter, select a profile, book a visit, then open Appointments to reschedule or cancel. Try submitting an incomplete form to see validation. Stop the API to see the error state and retry after restarting it.
+
+## AI assistance
+
+OpenAI Codex assisted with initial project scaffolding, React components, styling and documentation. Review and demonstrate the implementation in your own words.
