@@ -24,6 +24,13 @@ Copy `.env.example` to `.env` to override `VITE_API_URL` if needed. Never place 
 - `src/styles.css` contains responsive styles.
 - `db.json` provides sample doctors and appointment storage.
 
+## Bonus features
+
+- Favorites: save doctors using the heart button and browse them from Favorites.
+- Light and dark themes: use the theme button in the navigation bar.
+- Debounced search: results update 300 ms after typing stops.
+- Favorites and theme preferences persist in browser local storage through Zustand.
+
 ## Checks
 
 Run `npm run build` to create the production bundle. For local preview, run `npm run preview` alongside `npm run api`. The app uses browser history routes. A deployment must serve the app entry point for unknown paths and provide a reachable API. GitHub Pages alone cannot run JSON Server.
